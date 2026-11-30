@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1032,
+  "structure": "umbrella",
+  "slug": "solicitorsaustralia-110",
+  "project": "solicitors-in-australia-budget-tips-c700cf5af415e3ac5b50eae14e7",
+  "parent_t1_ref": "solicitorsaustralia-154",
+  "node_role": "feeder",
+  "money_target": "solicitorsaustralia.com.au",
+  "primary_kw": "solicitors in australia budget tips",
+  "intended_url": "https://sitesau.github.io/solicitorsaustralia-110/",
+  "tier": "T2",
+  "writeback_nonce": "4c75e4714607128c",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/solicitors-in-australia-40dc55bb2e02f135942538086a6702412948e1f/",
+      "anchor": "this solicitors in australia resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
